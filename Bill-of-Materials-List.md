@@ -22,7 +22,8 @@ To jump-start your build this will be a list of parts you will need and in some 
 |------|:------:|-----|-------|-------|
 | M4 Billet Tie Rod End (10) | $14.99 | [RC4WD](https://store.rc4wd.com/M4-High-Precision-Billet-Tie-Rod-End-wBall-Lip-Black-10_p_4405.html) | | Noah |
 | Rigid Front Axle | $199.99 | [RC4WD](https://store.rc4wd.com/Rigid-Front-Axle_p_7762.html) | | Noah | 
-| Rigid Rear Axle| $199.99 | [RC4WD](https://store.rc4wd.com/Rigid-Rear-Axle_p_7760.html) | | Noah |
+| Rigid Rear Axle| $199.99 | [RC4WD](https://store.rc4wd.com/Rigid-Rear-Axle_p_7760.html) | | Noah | 
+| KAZAGURUMA 2.2" BEADLOCK WHEELS | $49.99 (Set of 2) | [RC4WD](https://store.rc4wd.com/Kazaguruma-22-Beadlock-Wheels_p_7761.html) | Kyle |
 
 ## Camera
 | Part | Cost | URL | Notes | |
