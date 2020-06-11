@@ -10,12 +10,13 @@ To jump-start your build this will be a list of parts you will need and in some 
 |------|:------:|-----|-------|-------|
 | Jetson TX2 Developer Kit | $399.99 | [nvidia](https://developer.nvidia.com/embedded/jetson-tx2-developer-kit) | There is a student discount to lower the price to $299.99. | Noah |
 | Micro SD Card | $11.99 | [Amazon](https://www.amazon.com/Samsung-MicroSDXC-Adapter-MB-ME64GA-AM/dp/B06XX29S9Q/ref=as_li_ss_tl?utm_source=GitHub&utm_medium=link&linkCode=sl1&tag=greenrobot0f-20&linkId=5f88321fcebe8ba5a613e26205c08bd9&language=en_US&th=1) | Must be atleast 32GB (64GB recommended) | 
-|USB battery bank 100W | $69.95 | [sewelldirect](https://sewelldirect.com/products/mos-go-100w-usb-type-c-power-bank?variant=17219788341294&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping&stm_type=ppc&stm_source=adwords&stm_brand=unnasigned&campaignid=1585231856&adgroupid=60109576536&creative=297743863396&targetid:pla-294357559827&feeditemid=&&gclid=Cj0KCQjw-Mr0BRDyARIsAKEFbede8CWlH2uREXvwdgMK1e2er-zsBR3XRcuHay_HvkR3MZ03j7SIj2caAiHeEALw_wcB) | To power the TX2 in operation |
+| 4S Lipo Battery | $100 | [Amazon](https://www.amazon.com/Youme-Battery-6500mAh-Traxxas-，Helicopter，Airplane/dp/B07PD2CNQM/ref=sr_1_9?dchild=1&keywords=4s+lipo+battery&qid=1591895342&sr=8-9) | A 4S Lipo is recommended so that the tx2 can operate at max power while supplying sufficient power to peripherals such as the camera. If on a budget, a 3S will work but tx2 power setting may need to be lowered to max-Q. |
 
 ## 3D Printer Filament
 | Part | Cost | URL | Notes |
 |------|:------:|-----|-------|
-| NylonX Carbon Fiber filament 1.75mm (0.5kg) | $58.00 |[MatterHackers](https://www.matterhackers.com/store/l/nylonx-carbon-fiber-nylon-filament-1.75mm/sk/MD5LDGS7) | Quantity varies depending on how much you want to use for project. We recommend axles and chassis as minimum. |
+| NylonX Carbon Fiber filament 1.75mm (0.5kg) | $58.00 |[MatterHackers](https://www.matterhackers.com/store/l/nylonx-carbon-fiber-nylon-filament-1.75mm/sk/MD5LDGS7) | Quantity varies depending on how much you want to use for project. We recommend axles and chassis as minimum. | 
+| Filamentum ASA Filament (0.75kg) | $35.00 | [Fillamentum USA](https://shop.fillamentumusa.com/asa/asa-extrafill/asa-extrafill-traffic-black-2-85-mm-750-g) | Cheaper Alternative to NylonX but Significantly more difficult to Print
 
 ## Non-3D Printed Parts
 | Part | Cost | URL | Notes | |
