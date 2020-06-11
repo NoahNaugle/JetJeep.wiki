@@ -10,7 +10,7 @@ To jump-start your build this will be a list of parts you will need and in some 
 |------|:------:|-----|-------|-------|
 | Jetson TX2 Developer Kit | $399.99 | [nvidia](https://developer.nvidia.com/embedded/jetson-tx2-developer-kit) | There is a student discount to lower the price to $299.99. | Noah |
 | Micro SD Card | $11.99 | [Amazon](https://www.amazon.com/Samsung-MicroSDXC-Adapter-MB-ME64GA-AM/dp/B06XX29S9Q/ref=as_li_ss_tl?utm_source=GitHub&utm_medium=link&linkCode=sl1&tag=greenrobot0f-20&linkId=5f88321fcebe8ba5a613e26205c08bd9&language=en_US&th=1) | Must be atleast 32GB (64GB recommended) | 
-| 4S Lipo Battery (2-pack) | $100 | [Amazon](https://www.amazon.com/Youme-Battery-6500mAh-Traxxas-，Helicopter，Airplane/dp/B07PD2CNQM/ref=sr_1_9?dchild=1&keywords=4s+lipo+battery&qid=1591895342&sr=8-9) | A 4S Lipo is recommended so that the tx2 can operate at max power while supplying sufficient power to peripherals such as the camera. If on a budget, a 3S will work but tx2 power setting may need to be lowered to max-Q. |
+| 4S Lipo Battery (2-pack) | $100 | [Amazon](https://www.amazon.com/Youme-Battery-6500mAh-Traxxas-，Helicopter，Airplane/dp/B07PD2CNQM/ref=sr_1_9?dchild=1&keywords=4s+lipo+battery&qid=1591895342&sr=8-9) | <p>A 4S Lipo is recommended so that the tx2 can operate at max power while supplying sufficient power to peripherals such as the camera. If on a budget, a 3S will work but tx2 power setting may need to be lowered to max-Q.</p> <p> The second battery is used to power the motor.</p>
 
 ## 3D Printer Filament
 | Part | Cost | URL | Notes |
