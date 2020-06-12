@@ -44,7 +44,7 @@ To jump-start your build this will be a list of parts you will need and in some 
 |:------:|:------:|:------:|:----:| 
 | M4 Billet Tie Rod End (10) | $14.99 | [RC4WD](https://store.rc4wd.com/M4-High-Precision-Billet-Tie-Rod-End-wBall-Lip-Black-10_p_4405.html) | 8 are needed | 
 | RC4WD Z-S0030 M4 20mm Long Threaded Shaft (Set Screws) (10) | $7.50 | [Amazon](https://www.amazon.com/gp/product/B00A795LNU/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) | 8 are needed | 
-| RCLions 4pcs 110mm RC Shock Absorber Damper Internal Spring for 1/10 RC Crawler Car TRX4 SCX10 D90 Upgrade Parts | $25 | [Amazon](https://www.amazon.com/RCLions-Absorber-Internal-Crawler-Upgrade/dp/B07VTTY6QY/ref=sr_1_3?dchild=1&keywords=110mm+shocks&qid=1591972301&sr=8-3) | From our testing, 110mm shocks provided the best appearance and functionality. If using 100mm shocks ensure they are stiff, else the axles will hit the chassis before the shocks are fully compressed. 120mm shocks would work also.
+| RCLions 4pcs 110mm RC Shock Absorber Damper Internal Spring for 1/10 RC Crawler Car TRX4 SCX10 D90 Upgrade Parts | $25 | [Amazon](https://www.amazon.com/RCLions-Absorber-Internal-Crawler-Upgrade/dp/B07VTTY6QY/ref=sr_1_3?dchild=1&keywords=110mm+shocks&qid=1591972301&sr=8-3) | From our testing, 110mm shocks provided the best appearance and functionality. If using 100mm shocks ensure they are stiff, else the axles will hit the chassis before the shocks are fully compressed. 120mm shocks would work also. |
 
 ## RC Transmitter and Receiver 
 | Part | Cost | URL | Notes |  
