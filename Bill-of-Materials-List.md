@@ -32,19 +32,21 @@ To jump-start your build this will be a list of parts you will need and in some 
 
 ## Wheels, Axles, and Tires
 | Part | Cost | URL | Notes |
-|:------:|:------:|:------:|:----:|
-| M4 Billet Tie Rod End (10) | $14.99 | [RC4WD](https://store.rc4wd.com/M4-High-Precision-Billet-Tie-Rod-End-wBall-Lip-Black-10_p_4405.html) | 8 are needed | 
-| RC4WD Z-S0030 M4 20mm Long Threaded Shaft (Set Screws) (10) | $7.50 | [Amazon](https://www.amazon.com/gp/product/B00A795LNU/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) | 8 are needed |  
+|:------:|:------:|:------:|:----:|  
 | Rigid Front Axle | $199.99 | [RC4WD](https://store.rc4wd.com/Rigid-Front-Axle_p_7762.html) | These are premium axels. Cheaper Axels will work fine but follow the link and ensure the dimensions of the axles purchased are extremely close. | 
 | Rigid Rear Axle| $199.99 | [RC4WD](https://store.rc4wd.com/Rigid-Rear-Axle_p_7760.html) | We recommend these axles because they are the ones we're using and will ensure proper fit if following our guide. | 
-| KAZAGURUMA 2.2" BEADLOCK WHEELS | $49.99 (Set of 2) | [RC4WD](https://store.rc4wd.com/Kazaguruma-22-Beadlock-Wheels_p_7761.html) | These wheels are designed specifically for the recommended axles. If on a budget, consider purchasing 1.9 in. wheels and tires | $5 | [RC4WD](https://store.rc4wd.com/RC4WD-40mm-Metric-Hex-T-Wrench-Tool_p_5535.html) | Needed for attaching M2 lock nuts to wheels |
-| RC4WD 4.0MM METRIC HEX T-WRENCH TOOL | $
+| KAZAGURUMA 2.2" BEADLOCK WHEELS | $49.99 (Set of 2) | [RC4WD](https://store.rc4wd.com/Kazaguruma-22-Beadlock-Wheels_p_7761.html) | These wheels are designed specifically for the recommended axles. If on a budget, consider purchasing 1.9 in. wheels and tires | 
+| RC4WD 4.0MM METRIC HEX T-WRENCH TOOL | $5 |[RC4WD](https://store.rc4wd.com/RC4WD-40mm-Metric-Hex-T-Wrench-Tool_p_5535.html) | Needed for attaching M2 lock nuts to wheels | 
 |RC4WD MICKEY THOMPSON 2.2" BAJA MTZ SCALE TIRES(set of 4) | $120 | [RC4WD](https://store.rc4wd.com/RC4WD-Mickey-Thompson-22-Baja-MTZ-Scale-Tires_p_2384.html) | These tires were selected because many real life jeeps have them. They are quite expensive so be sure any alternatives are less than 124mm outer diameter. |
 
 ## Links and Shocks 
 | Part | Cost | URL | Notes |
-|:------:|:------:|:------:|:----:|
-## RC Components 
+|:------:|:------:|:------:|:----:| 
+| M4 Billet Tie Rod End (10) | $14.99 | [RC4WD](https://store.rc4wd.com/M4-High-Precision-Billet-Tie-Rod-End-wBall-Lip-Black-10_p_4405.html) | 8 are needed | 
+| RC4WD Z-S0030 M4 20mm Long Threaded Shaft (Set Screws) (10) | $7.50 | [Amazon](https://www.amazon.com/gp/product/B00A795LNU/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) | 8 are needed | 
+| RCLions 4pcs 110mm RC Shock Absorber Damper Internal Spring for 1/10 RC Crawler Car TRX4 SCX10 D90 Upgrade Parts | $25 | [Amazon](https://www.amazon.com/RCLions-Absorber-Internal-Crawler-Upgrade/dp/B07VTTY6QY/ref=sr_1_3?dchild=1&keywords=110mm+shocks&qid=1591972301&sr=8-3) | From our testing, 110mm shocks provided the best appearance and functionality. If using 100mm shocks ensure they are stiff, else the axles will hit the chassis before the shocks are fully compressed. 120mm shocks would work also.
+
+## RC Transmitter and Receiver 
 | Part | Cost | URL | Notes |  
 |:----:|:----:|:----:|:----:| 
 | Flysky FS-GT5 6CH AFHDS RC Transmitter w/ FS-BS6 Receiver | $80 | [Amazon](https://www.amazon.com/gp/product/B07B2SVQ3M/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) | Batteries not included. Any RC transmitter Receiver that operates between 5-8 volts will work but ensure the combination has at least 4 channels for controlling steering, throttle, and the locking differentials. |
